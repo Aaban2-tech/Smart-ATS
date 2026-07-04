@@ -1,0 +1,268 @@
+/* Premium typography import for structural clarity */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@import url('https://cdn.jsdelivr.net/npm/tailwindcss@3.4.1/dist/tailwind.min.css');
+
+/* ================= THE ELEGANT ATS THEME ================= */
+
+body {
+    background-color: #090d16 !important; /* Deep Premium Midnight Carbon */
+    color: #f8fafc !important; /* Crystal clear high-contrast white text */
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    -webkit-font-smoothing: antialiased;
+    letter-spacing: -0.015em;
+}
+
+/* Elegant Sticky Navigation Bar */
+.nav-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    background-color: rgba(17, 24, 39, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    background: linear-gradient(135deg, #e0e7ff 0%, #6366f1 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.stats {
+    font-size: 13px;
+    color: #94a3b8;
+    background-color: rgba(255, 255, 255, 0.03);
+    padding: 6px 14px;
+    border-radius: 9999px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Master Balanced Grid */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 360px 1fr;
+    gap: 32px;
+    max-width: 1500px;
+    margin: 40px auto;
+    padding: 0 40px;
+}
+
+/* Premium Structured Cards */
+.control-panel, .table-container {
+    background-color: #111827; /* Solid Navy Slate */
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+}
+
+h2 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+/* Beautiful Minimal Drag & Drop Area */
+#dropzone {
+    background-color: #030712;
+    border: 1px dashed #374151;
+    border-radius: 12px;
+    padding: 40px 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+#dropzone:hover {
+    border-color: #6366f1;
+    background-color: rgba(99, 102, 241, 0.03);
+}
+
+.upload-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+}
+
+.upload-subtitle {
+    font-size: 12px;
+    color: #64748b;
+}
+
+/* Inputs & Forms (Extremely Clean) */
+.input-group {
+    margin-top: 24px;
+    margin-bottom: 24px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    color: #94a3b8;
+    margin-bottom: 8px;
+}
+
+textarea, input[type="text"] {
+    width: 100%;
+    background-color: #030712;
+    border: 1px solid #1f2937;
+    border-radius: 10px;
+    padding: 14px;
+    color: #ffffff;
+    font-size: 14px;
+    transition: all 0.15s ease;
+}
+
+textarea:focus, input[type="text"]:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.15);
+    outline: none;
+}
+
+/* Premium Actions Buttons */
+#process-btn {
+    width: 100%;
+    background-color: #4f46e5;
+    color: #ffffff;
+    padding: 14px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#process-btn:hover {
+    background-color: #4338ca;
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.2);
+}
+
+/* Search Box Area */
+.search-box {
+    display: flex;
+    gap: 12px;
+    background-color: #111827;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 10px;
+    border-radius: 14px;
+    margin-bottom: 32px;
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+}
+
+.search-box input[type="text"] {
+    border: none !important;
+    background-color: transparent !important;
+    font-size: 15px;
+}
+
+#search-btn {
+    background-color: #1f2937;
+    border: 1px solid #374151;
+    color: #ffffff;
+    padding: 0 24px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+#search-btn:hover {
+    background-color: #374151;
+    border-color: #4b5563;
+}
+
+/* High-End Enterprise Table Structure */
+.table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #1f2937;
+    padding-bottom: 18px;
+    margin-bottom: 20px;
+}
+
+.table-header h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+#results-count {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    background-color: rgba(99, 102, 241, 0.1);
+    color: #a5b4fc;
+    padding: 6px 14px;
+    border-radius: 9999px;
+    border: 1px solid rgba(99, 102, 241, 0.2);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #64748b;
+    padding: 14px 20px;
+    border-bottom: 1px solid #1f2937;
+}
+
+td {
+    padding: 18px 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.02);
+    font-size: 14px;
+    color: #e2e8f0;
+}
+
+#candidates-table-body tr {
+    transition: background-color 0.15s ease;
+}
+
+#candidates-table-body tr:hover {
+    background-color: rgba(255, 255, 255, 0.015);
+}
+
+/* Files Tokens Tokens */
+#file-list div {
+    background-color: #030712;
+    border: 1px solid #1f2937;
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    font-size: 13px;
+    color: #cbd5e1;
+    display: flex;
+    align-items: center;
+}
+
+/* Subtle Modern Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #090d16;
+}
+::-webkit-scrollbar-thumb {
+    background: #1f2937;
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #374151;
+}

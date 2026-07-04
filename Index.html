@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartATS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="nav-bar">
+        <h1 class="logo">SmartATS</h1>
+        <span class="stats">Total Resumes: <strong id="total-count">0</strong></span>
+    </nav>
+
+    <main class="dashboard-grid">
+        
+        <section class="control-panel">
+            <h2>Upload Resume</h2>
+            
+            <div id="dropzone">
+                <input type="file" id="file-input" multiple class="hidden" accept=".pdf,.docx,.txt">
+                <p class="upload-title">Drag & drop resumes here</p>
+                <p class="upload-subtitle">Supports PDF, DOCX, TXT</p>
+            </div>
+            
+            <div id="file-list-container" class="hidden">
+                <h3>Selected Files:</h3>
+                <div id="file-list"></div>
+            </div>
+
+            <div class="input-group">
+                <label>Job Description</label>
+                <textarea id="jd-input" rows="5" placeholder="Paste JD here to calculate match score..."></textarea>
+            </div>
+
+            <button id="process-btn">Process & Rank Resumes</button>
+        </section>
+
+        <section class="results-panel">
+            
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search by skills (e.g., Node.js, React, Python)...">
+                <button id="search-btn">Search</button>
+            </div>
+
+            <div class="table-container">
+                <div class="table-header">
+                    <h2>Ranked Candidates</h2>
+                    <span id="results-count">0 Found</span>
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Candidate Name</th>
+                            <th class="text-center">Score</th>
+                            <th>Skills</th>
+                        </tr>
+                    </thead>
+                    <tbody id="candidates-table-body">
+                        <tr id="empty-state">
+                            <td colspan="3" class="text-center empty-text">
+                                No resumes uploaded yet.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
